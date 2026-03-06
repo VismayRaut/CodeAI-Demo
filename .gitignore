@@ -1,0 +1,93 @@
+# =============================
+# Python
+# =============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =============================
+# Virtual Environments
+# =============================
+venv/
+env/
+ENV/
+.venv/
+.env_backup/
+
+# =============================
+# Environment & Secrets
+# =============================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# =============================
+# Vector Store / Database
+# =============================
+*.db
+*.sqlite3
+chroma_db/
+faiss_index/
+vector_store/
+*.pkl
+*.npy
+
+# =============================
+# IDE / Editor
+# =============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =============================
+# Jupyter Notebooks
+# =============================
+.ipynb_checkpoints/
+*.ipynb
+
+# =============================
+# Logs & Temp Files
+# =============================
+*.log
+*.tmp
+*.temp
+logs/
+temp/
+
+# =============================
+# Docker
+# =============================
+.dockerignore
+
+# =============================
+# OS
+# =============================
+desktop.ini
+ehthumbs.db
